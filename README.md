@@ -4,11 +4,14 @@ Una demolición controlada simulada en 3D y filmada como si fuera una noticia en
 
 **No es un hecho real.** El canal, la ciudad y la torre son inventados.
 
+![Un rascacielos cayendo entre polvo, con el texto: Esto no es real.](preview.jpg)
+
 ## Cómo verla
 
-En línea: **https://ingalejandrodcb.github.io/halden-tower/**
+1. Abre [`index.html`](index.html) y pulsa el botón de descarga (**Download raw file**).
+2. Abre el archivo descargado en un navegador con WebGL 2. Va mejor en un computador y funciona sin conexión.
 
-O abre `index.html` en un navegador con WebGL 2. Funciona sin conexión.
+Qué puedes hacer:
 
 - **Congelar y girar** detiene la caída y da la vuelta a la torre.
 - **Detonar otra vez** la repite.
